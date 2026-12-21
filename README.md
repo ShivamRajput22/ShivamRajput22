@@ -300,3 +300,15 @@ Agentic AI · LLMs · Tool Calling · Agent Orchestration
 <!-- ====================================================== -->
 <!-- END OF PHASE 05                                        -->
 <!-- ====================================================== -->
+
+<!-- PHASE 06 | GITHUB CONTRIBUTIONS -->
+
+<h2 align="center">GitHub Contributions</h2>
+
+<p align="center">
+  <img src="./profile/snake.svg"
+       width="100%"
+       alt="Animated GitHub Contributions"/>
+</p>
+
+<!-- END OF PHASE 06 -->
