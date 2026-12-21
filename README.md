@@ -30,17 +30,15 @@
 <tr>
 <td width="70%" valign="middle" align="left">
 
-<ul>
-<li><b>Professional Identity:</b> IBM Certified Data Scientist & AI/ML Engineer specialising in Machine Learning, Deep Learning, Generative AI and statistical modelling across UK, US and Indian business environments.</li>
+<p>👨‍💻 <b>Professional Identity:</b> IBM Certified Data Scientist & AI/ML Engineer specialising in Machine Learning, Deep Learning, Generative AI and statistical modelling across UK, US and Indian business environments.</p>
 
-<li><b>Data Science & Machine Learning:</b> Developing predictive models across regression, classification, time-series forecasting and anomaly detection, with expertise in feature engineering and model optimisation.</li>
+<p>📊 <b>Data Science & Machine Learning:</b> Developing predictive models across regression, classification, time-series forecasting and anomaly detection, with expertise in feature engineering and model optimisation.</p>
 
-<li><b>AI & Generative AI Engineering:</b> Building LLM-powered applications, intelligent AI agents and RAG systems across 500+ documents using LangChain, embeddings and vector databases.</li>
+<p>🧠 <b>AI & Generative AI Engineering:</b> Building LLM-powered applications, intelligent AI agents and RAG systems across 500+ documents using LangChain, embeddings and vector databases.</p>
 
-<li><b>Data Engineering & MLOps:</b> Engineering scalable data pipelines, automated ETL workflows and model deployment using Python, SQL, PySpark, Databricks, MLflow, FastAPI, Docker and AWS.</li>
+<p>⚙️ <b>Data Engineering & MLOps:</b> Engineering scalable data pipelines, automated ETL workflows and model deployment using Python, SQL, PySpark, Databricks, MLflow, FastAPI, Docker and AWS.</p>
 
-<li><b>Business Impact:</b> Delivered 8+ end-to-end projects, processed 18M+ records, generated £43K+ in savings, improved data-processing accuracy by 22% and reduced model validation errors by 33%.</li>
-</ul>
+<p>📈 <b>Business Impact:</b> Delivered <b>8+ end-to-end projects</b>, processed <b>18M+ records</b>, generated <b>£43K+ in savings</b>, improved data-processing accuracy by 22% and reduced model validation errors by 33%.</p>
 
 </td>
 <td width="30%" align="center" valign="middle">
