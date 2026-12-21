@@ -297,18 +297,14 @@ Agentic AI · LLMs · Tool Calling · Agent Orchestration
 
 <br clear="all"/>
 
-<!-- ====================================================== -->
-<!-- END OF PHASE 05                                        -->
-<!-- ====================================================== -->
+<!-- PHASE 06 | DAILY QUOTE -->
 
-<!-- PHASE 06 | GITHUB CONTRIBUTIONS -->
-
-<h2 align="center">GitHub Contributions</h2>
-
+<!-- DAILY_QUOTE_START -->
 <p align="center">
-  <img src="./profile/snake.svg"
-       width="100%"
-       alt="Animated GitHub Contributions"/>
+  <i>“The purpose of computing is insight, not numbers.”</i>
+  <br/>
+  <b>— Richard Hamming</b>
 </p>
+<!-- DAILY_QUOTE_END -->
 
 <!-- END OF PHASE 06 -->
