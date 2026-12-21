@@ -210,3 +210,93 @@
 <!-- ====================================================== -->
 <!-- END OF PHASE 03                                        -->
 <!-- ====================================================== -->
+
+<!-- ====================================================== -->
+<!-- PHASE 05 | EDUCATION & PROFESSIONAL CREDENTIALS        -->
+<!-- ====================================================== -->
+
+<h2 align="left">Education & Professional Credentials</h2>
+
+<!-- KINGSTON UNIVERSITY LONDON -->
+
+<p align="left">
+<a href="https://commons.wikimedia.org/wiki/File:Kingston_University_square_logo.svg">
+<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/6/69/Kingston_University_square_logo.svg" width="72" height="72" alt="Kingston University London" title="Logo: LeMagicUnicorn, CC BY-SA 4.0"/>
+</a>
+<b>Kingston University London</b>
+<br/>
+MSc Data Science
+<br/>
+London, United Kingdom
+</p>
+
+<br clear="all"/>
+
+
+<!-- IBM PROFESSIONAL CERTIFICATIONS -->
+
+<p align="left">
+<img align="left" src="https://api.iconify.design/simple-icons/ibm.svg?color=%23054ADA" width="72" height="96" alt="IBM"/>
+<b>IBM Professional Certifications</b>
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> Data Science Professional Certificate
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> Data Analyst Professional Certificate
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> Data Analysis with Python
+</p>
+
+<br clear="all"/>
+<!-- GOOGLE -->
+
+<p align="left">
+<img align="left" src="https://api.iconify.design/logos/google-icon.svg" width="72" height="72" alt="Google"/>
+<b>Google</b>
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> Google Data Analytics Professional Certificate
+</p>
+
+<br clear="all"/>
+
+<!-- CIFA -->
+
+<p align="left">
+<img align="left" src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23173B65" width="72" height="72" alt="CIFA Qualification"/>
+<b>CIFA</b>
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> UK Financial Regulation
+<br/>
+Financial Markets · Regulatory Knowledge · Compliance
+</p>
+
+<br clear="all"/>
+
+<!-- ANTHROPIC -->
+
+<p align="left">
+<img align="left" src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="72" height="72" alt="Claude"/>
+<b>Anthropic</b>
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> Claude Code
+<br/>
+AI-Assisted Software Engineering · Intelligent Development Workflows
+</p>
+
+<br clear="all"/>
+
+<!-- HUGGING FACE -->
+
+<p align="left">
+<img align="left" src="https://api.iconify.design/logos/hugging-face-icon.svg" width="72" height="72" alt="Hugging Face"/>
+<b>Hugging Face</b>
+<br/>
+<img src="https://api.iconify.design/lucide/award.svg?color=%233182CE" width="18"/> AI Agents Course
+<br/>
+Agentic AI · LLMs · Tool Calling · Agent Orchestration
+</p>
+
+<br clear="all"/>
+
+<!-- ====================================================== -->
+<!-- END OF PHASE 05                                        -->
+<!-- ====================================================== -->
