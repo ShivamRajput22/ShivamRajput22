@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="120" viewBox="0 0 950 120">
+  <g stroke="#58A6FF" stroke-width="1" opacity="0.25">
+    <path d="M20 20 L130 90 L240 25 L350 100"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="4s" repeatCount="indefinite"/></path>
+    <path d="M600 20 L710 90 L820 25 L930 100"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="5s" repeatCount="indefinite"/></path>
+  </g>
+  <g fill="#00BFFF" opacity="0.5">
+    <circle r="3"><animateMotion path="M20 20 L130 90 L240 25 L350 100" dur="6s" repeatCount="indefinite"/></circle>
+    <circle r="4"><animateMotion path="M930 100 L820 25 L710 90 L600 20" dur="7s" repeatCount="indefinite"/></circle>
+    <circle r="3"><animateMotion path="M0 110 Q475 0 950 110" dur="9s" repeatCount="indefinite"/></circle>
+    <circle r="2"><animateMotion path="M950 10 Q475 120 0 10" dur="8s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="475" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="52" font-weight="800" fill="#003B73">Shivam Rajput</text>
+  <text x="475" y="98" text-anchor="middle" font-family="Fira Code, monospace" font-size="22" font-weight="600" fill="#005A9C">IBM Certified Data Scientist &amp; AI/ML Engineer</text>
+</svg>
