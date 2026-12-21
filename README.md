@@ -24,11 +24,14 @@
 
 <!-- PHASE 02 | PROFESSIONAL OVERVIEW -->
 
-<h2 align="center">Professional Overview</h2>
+<h2 align="left">Professional Overview</h2>
 
-<table>
-<tr>
-<td width="70%" valign="middle" align="left">
+<div align="left">
+
+<img align="right" 
+     src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"
+     width="300"
+     alt="Coding Animation"/>
 
 <p>👨‍💻 <b>Professional Identity:</b> IBM Certified Data Scientist & AI/ML Engineer specialising in Machine Learning, Deep Learning, Generative AI and statistical modelling across UK, US and Indian business environments.</p>
 
@@ -40,12 +43,9 @@
 
 <p>📈 <b>Business Impact:</b> Delivered <b>8+ end-to-end projects</b>, processed <b>18M+ records</b>, generated <b>£43K+ in savings</b>, improved data-processing accuracy by 22% and reduced model validation errors by 33%.</p>
 
-</td>
-<td width="30%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="300" alt="Coding Animation"/>
-</td>
-</tr>
-</table>
+</div>
+
+<br clear="all"/>
 
 <!-- END OF PHASE 02 -->
 
@@ -297,14 +297,12 @@ Agentic AI · LLMs · Tool Calling · Agent Orchestration
 
 <br clear="all"/>
 
-<!-- PHASE 06 | DAILY QUOTE -->
 
-<!-- DAILY_QUOTE_START -->
+
+<!-- PHASE 06 | ANIMATED QUOTE -->
+
 <p align="center">
-  <i>“The purpose of computing is insight, not numbers.”</i>
-  <br/>
-  <b>— Richard Hamming</b>
+  <img src="./daily-quote.svg" width="100%" alt="Animated Quote"/>
 </p>
-<!-- DAILY_QUOTE_END -->
 
 <!-- END OF PHASE 06 -->
