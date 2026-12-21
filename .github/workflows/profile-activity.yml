@@ -1,4 +1,4 @@
-name: Update GitHub Profile Activity
+name: Update GitHub Contributions
 
 on:
   push:
@@ -25,15 +25,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Create Profile Folder
+      - name: Create Profile Directory
         run: mkdir -p profile
-
-      - name: Generate Contribution Statistics
-        uses: zients/github-readme-streak-stats@v2
-        with:
-          options: "user=ShivamRajput22&theme=transparent&background=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakNum=2563EB&sideNums=2563EB&currStreakLabel=64748B&sideLabels=64748B&dates=64748B&card_width=720&disable_animations=true"
-          path: profile/streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Contribution Animation
         uses: Platane/snk/svg-only@v3
@@ -41,20 +34,20 @@ jobs:
           github_user_name: ShivamRajput22
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            profile/snake.svg?color_snake=#2563EB&color_dots=#E2E8F0,#BFDBFE,#93C5FD,#60A5FA,#2563EB
-            profile/snake-dark.svg?color_snake=#60A5FA&color_dots=#334155,#1E3A8A,#2563EB,#60A5FA,#BFDBFE
+            profile/snake.svg?color_snake=#2563EB&color_dots=#DBEAFE,#93C5FD,#60A5FA,#3B82F6,#1D4ED8
+            profile/snake-dark.svg?color_snake=#60A5FA&color_dots=#1E293B,#1E40AF,#2563EB,#60A5FA,#BFDBFE
 
-      - name: Save Profile Activity
+      - name: Save Contribution Animation
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/*.svg
+          git add profile/snake.svg profile/snake-dark.svg
 
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Update GitHub profile activity"
+            git commit -m "Update contribution animation"
             git pull --rebase origin main
             git push
           fi
