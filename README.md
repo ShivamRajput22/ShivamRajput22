@@ -299,10 +299,57 @@ Agentic AI · LLMs · Tool Calling · Agent Orchestration
 
 
 
-<!-- PHASE 06 | ANIMATED QUOTE -->
+<!-- ====================================================== -->
+<!-- PHASE 06 | LET'S CONNECT                               -->
+<!-- ====================================================== -->
 
-<p align="center">
-  <img src="./daily-quote.svg" width="100%" alt="Animated Quote"/>
+<h2 align="left">Let's Connect</h2>
+
+<p align="left">
+
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://skillicons.dev/icons?i=linkedin"
+       width="28" align="middle" alt="LinkedIn"/>
+  <b>LinkedIn</b>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://github.com/ShivamRajput22">
+  <img src="https://skillicons.dev/icons?i=github"
+       width="28" align="middle" alt="GitHub"/>
+  <b>GitHub</b>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="YOUR_PORTFOLIO_URL">
+  <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB"
+       width="28" align="middle" alt="Portfolio"/>
+  <b>Portfolio</b>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://skillicons.dev/icons?i=gmail"
+       width="28" align="middle" alt="Email"/>
+  <b>Email</b>
+</a>
+
 </p>
 
 <!-- END OF PHASE 06 -->
+
+<hr/>
+
+<!-- ====================================================== -->
+<!-- PHASE 07 | ANIMATED QUOTE                              -->
+<!-- ====================================================== -->
+
+<p align="center">
+  <img src="./daily-quote.svg"
+       width="100%"
+       alt="Animated Quote"/>
+</p>
+
+<!-- END OF PHASE 07 -->
+
+
