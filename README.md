@@ -133,6 +133,105 @@
 
 <!-- END OF PHASE 03 -->
 <!-- ====================================================== -->
+<!-- PHASE 04 | FEATURED PROJECTS                           -->
+<!-- ====================================================== -->
+
+<div align="left">
+
+<h2 align="left">Featured Projects</h2>
+
+<details>
+<summary>
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4c8.svg" width="26" alt="Forecasting"/>
+<b> Newcastle Coal Price Forecasting</b>
+</summary>
+
+<p>Multivariate time-series forecasting framework integrating global commodity market signals to support procurement optimisation and price-risk management.</p>
+
+<p><b>Model Performance:</b> R² 0.93 · MAPE 1.21% · RMSE 1.63 on the unseen 2025 holdout dataset.</p>
+
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="36" alt="Technology Stack"/>
+
+<p><b>Technical Expertise:</b> XGBoost · SARIMAX · Feature Engineering · Time-Series Forecasting · Model Evaluation</p>
+
+<a href="https://github.com/ShivamRajput22/Newcastle-coal-price-forecasting">
+<b>Explore Project ↗</b>
+</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1fac0.svg" width="26" alt="Healthcare"/>
+<b> Cardiovascular Disease Prediction</b>
+</summary>
+
+<p>Machine learning framework for cardiovascular risk prediction, comparative model evaluation and explainable artificial intelligence.</p>
+
+<p><b>Methodology:</b> Six ML models · Five-fold cross-validation · SHAP interpretability.</p>
+
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark" height="36" alt="Technology Stack"/>
+
+<p><b>Technical Expertise:</b> Classification · Random Forest · XGBoost · Neural Networks · Hyperparameter Tuning · Explainable AI</p>
+
+<a href="https://github.com/ShivamRajput22/Cardiovascular-Disease-Prediction-Using-Machine-Learning-Techniques">
+<b>Explore Project ↗</b>
+</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4ca.svg" width="26" alt="Analytics"/>
+<b> Job Market Analytics Pipeline</b>
+</summary>
+
+<p>End-to-end analytics engineering pipeline transforming raw job market datasets into validated, reproducible and analytics-ready data models.</p>
+
+<p><b>Project Scale:</b> Approximately 692K job postings · 12 months of data · Four analytical models.</p>
+
+<img src="https://skillicons.dev/icons?i=python,githubactions&theme=dark" height="36" alt="Technology Stack"/>
+<img src="https://api.iconify.design/simple-icons/dbt.svg?color=%23FF694B" width="36" height="36" alt="dbt"/>
+<img src="https://api.iconify.design/simple-icons/duckdb.svg?color=%23D4B000" width="36" height="36" alt="DuckDB"/>
+
+<p><b>Technical Expertise:</b> dbt · DuckDB · SQL · ELT · Data Quality · CI/CD · Workflow Automation</p>
+
+<a href="https://github.com/ShivamRajput22/Job-market-analytics-pipeline">
+<b>Explore Project ↗</b>
+</a>
+
+</details>
+
+<details>
+<summary>
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f916.svg" width="26" alt="Agentic AI"/>
+<b> Agentic AI Deep Research</b>
+</summary>
+
+<p>Modular AI research framework using stateful LLM workflows, structured reasoning and intelligent orchestration to transform ambiguous queries into actionable research briefs.</p>
+
+<p><b>Implementation:</b> Research scoping · Structured outputs · Conversational memory · Conditional routing · Multi-provider LLM integration.</p>
+
+<p><b>Status:</b> Research-scoping MVP implemented. Multi-agent research execution and evidence validation are under development.</p>
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="36" alt="Python"/>
+<img src="https://api.iconify.design/simple-icons/langchain.svg?color=%232F855A" width="36" height="36" alt="LangChain"/>
+<img src="https://api.iconify.design/simple-icons/langgraph.svg?color=%23A5C9AE" width="36" height="36" alt="LangGraph"/>
+
+<p><b>Technical Expertise:</b> LangGraph · LangChain · Gemini · Groq · Pydantic · LLM Orchestration · Stateful Workflows</p>
+
+<a href="https://github.com/ShivamRajput22/Agentic_AI_Deep_Research">
+<b>Explore Project ↗</b>
+</a>
+
+</details>
+
+</div>
+
+<!-- ====================================================== -->
+<!-- END OF PHASE 04                                        -->
+<!-- ====================================================== -->
+<!-- ====================================================== -->
 <!-- PHASE 05 | EDUCATION & PROFESSIONAL CREDENTIALS        -->
 <!-- ====================================================== -->
 
